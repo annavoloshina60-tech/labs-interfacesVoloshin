@@ -19,11 +19,11 @@
 
 # изменён текст и цвет заголовка (вкладка Elements)
 
-![Скриншот](screenshots/screen2.png)
+![Скриншот](screenshots/screen4.png)
 
 # Вкладка Network: список загруженных файлов
 
-![Скриншот](screenshots/screen4.png)
+![Скриншот](screenshots/screen2.png)
 
 # Доп. задание
 
