@@ -14,7 +14,7 @@
 
 
 
-!\[Скриншот DevTools](screenshots/screen1.png)
+![Скриншот DevTools](screenshots/screen1.png)
 
 
 
