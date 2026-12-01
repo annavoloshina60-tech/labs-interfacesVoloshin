@@ -8,11 +8,11 @@
 
 **Рисунок 2 — Карточка профиля в десктопной версии (~1280px)**
 
-<img src="screenshots/profile-1280.png" alt="Профиль десктоп" width="900">
+<img src="screenshots/profile-375.png" alt="Профиль мобильный" width="400">
 
 **Рисунок 3 — Карточка профиля в мобильной версии (~375px)**
 
-<img src="screenshots/profile-375.png" alt="Профиль мобильный" width="400">
+<img src="screenshots/profile-1280.png" alt="Профиль десктоп" width="900">
 
 **Рисунок 4 — Карточка профиля на широком экране (≥1200px)**
 
