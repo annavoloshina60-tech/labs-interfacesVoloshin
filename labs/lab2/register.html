@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — Личный кабинет студента</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header__inner">
+      <a class="app-header__logo" href="login.html">Личный кабинет студента</a>
+      <nav class="app-nav" aria-label="Основная навигация">
+        <a href="login.html">Авторизация</a>
+        <a href="register.html" aria-current="page">Регистрация</a>
+        <a href="profile.html">Личный кабинет</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-main app-main--login">
+    <form class="login-form" action="login.html" method="get" aria-labelledby="register-title">
+      <h1 id="register-title">Регистрация</h1>
+      <p class="login-form__description">Создайте аккаунт для доступа к личному кабинету.</p>
+      <div class="form-field">
+        <label for="fio">ФИО</label>
+        <input id="fio" type="text" autocomplete="name" required>
+      </div>
+      <div class="form-field">
+        <label for="group">Группа</label>
+        <input id="group" type="text" autocomplete="off" required>
+      </div>
+      <div class="form-field">
+        <label for="email">Email</label>
+        <input id="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="form-field">
+        <label for="pwd">Пароль</label>
+        <input id="pwd" type="password" autocomplete="new-password" required minlength="6">
+      </div>
+      <div class="form-field">
+        <label for="pwd-confirm">Повторите пароль</label>
+        <input id="pwd-confirm" type="password" autocomplete="new-password" required minlength="6">
+      </div>
+      <label class="checkbox-label" for="agree">
+        <input type="checkbox" id="agree" required>
+        <span>Согласен с условиями использования</span>
+      </label>
+      <button type="submit">Зарегистрироваться</button>
+      <p style="text-align:center;font-size:0.875rem;color:var(--color-text-muted);">
+        Уже есть аккаунт? <a href="login.html">Войти</a>
+      </p>
+    </form>
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2026 Личный кабинет студента</p>
+  </footer>
+</body>
+</html>
