@@ -17,6 +17,13 @@
 ![Скриншот DevTools](screenshots/screen1.png)
 
 
+# изменён текст и цвет заголовка (вкладка Elements)
+
+![Скриншот](screenshots/screen2.png)
+
+# Вкладка Network: список загруженных файлов
+
+![Скриншот](screenshots/screen3.png)
 
 # Доп. задание
 
