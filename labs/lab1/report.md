@@ -23,7 +23,7 @@
 
 # Вкладка Network: список загруженных файлов
 
-![Скриншот](screenshots/screen3.png)
+![Скриншот](screenshots/screen4.png)
 
 # Доп. задание
 
