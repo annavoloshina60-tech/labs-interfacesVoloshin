@@ -6,7 +6,7 @@
 
 
 
-В ходе лабораторной работы были установлены и настроены Node.js версии LTS, Visual Studio Code с расширениями ESLint, Prettier и Live Server, а также Git. Проверены версии Node.js и npm через терминал, заданы имя и email автора в Git. Стартовый архив курса student-portal-starter распакован, открыта страница static-app/index.html через Live Server, изучены вкладки DevTools (Elements, Console, Network). В папке react-app успешно выполнена установка зависимостей командой npm i — сгенерирована папка node\_modules. Все этапы работы выполнены, поставленная цель достигнута.
+В ходе лабораторной работы были установлены и настроены Node.js ( с некой трудностью, windows блокировал) версии LTS, Visual Studio Code с расширениями ESLint, Prettier и Live Server, а также Git. Проверены версии Node.js и npm через терминал, заданы имя и email автора в Git. Стартовый архив курса student-portal-starter распакован, открыта страница static-app/index.html через Live Server, изучены вкладки DevTools (Elements, Console, Network). В папке react-app успешно выполнена установка зависимостей командой npm i — сгенерирована папка node\_modules. Все этапы работы выполнены, поставленная цель достигнута.
 
 
 
