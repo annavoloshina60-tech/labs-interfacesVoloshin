@@ -45,8 +45,8 @@ Flexbox — это одномерная раскладка: элементы в�
 | Ширина экрана | Размер аватара | Отступы карточки |
 |---|---|---|
 | 1000px (ниже порога) | 112×112px | 32px |
-| 1200px (выше порога) | 160×160px | 48px |
+| 1280px (выше порога) | 160×160px | 48px |
 
-<img src="screenshots/profile-1000.png" alt="1000px" width="450"> <img src="screenshots/profile-1200.png" alt="1200px" width="450">
+<img src="screenshots/profile-narrow.png" alt="1000px" width="450"> <img src="screenshots/profile-wide.png" alt="1280px" width="450">
 
 При ширине окна 1000px правило `@media (min-width: 1200px)` не срабатывает — аватар остаётся 112×112px. При 1200px правило применяется, аватар увеличивается до 160×160px, а внутренние отступы карточки до 48px. Проверено через DevTools → Responsive Mode.
