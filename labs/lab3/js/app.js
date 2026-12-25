@@ -54,3 +54,20 @@ console.log(getAverageGradeBySemester(grades, 3));
 
 console.log("=== getBestSubject (ДЗ) ===");
 console.log(getBestSubject(grades));
+
+// ДЗ: расчёт среднего балла за учебный год (два семестра)
+function getAverageGradeByYear(grades, semesters) {
+  const yearGrades = grades.filter(item => semesters.includes(item.semester));
+  return getAverageGrade(yearGrades);
+}
+
+console.log("=== Средний балл за учебный год (семестры 2 и 3) ===");
+console.log("Семестры:", [2, 3]);
+console.log("Оценки, вошедшие в расчёт:");
+console.log(grades.filter(item => [2, 3].includes(item.semester)));
+console.log("Средний балл за год:", getAverageGradeByYear(grades, [2, 3]));
+
+console.log("=== Самопроверка: меняем оценку другого года ===");
+grades.push({ subject: "Физкультура", semester: 1, grade: 2 });
+console.log("Добавлена оценка 1-го семестра: Физкультура — 2");
+console.log("Средний за год (2 и 3) после изменения:", getAverageGradeByYear(grades, [2, 3]));
