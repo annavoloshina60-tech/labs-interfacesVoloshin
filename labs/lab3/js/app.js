@@ -12,6 +12,8 @@ const grades = [
   { subject: "Проектирование интерфейсов", semester: 3, grade: 5 },
   { subject: "Базы данных", semester: 3, grade: 4 },
   { subject: "Математика", semester: 3, grade: 4 },
+  { subject: "Тестирование ПО", semester: 4, grade: 5 },
+  { subject: "Веб-технологии", semester: 4, grade: 4 },
   { subject: "Операционные системы", semester: 2, grade: 4 },
   { subject: "Дискретная математика", semester: 2, grade: 5 },
 ];
@@ -61,13 +63,15 @@ function getAverageGradeByYear(grades, semesters) {
   return getAverageGrade(yearGrades);
 }
 
-console.log("=== Средний балл за учебный год (семестры 2 и 3) ===");
-console.log("Семестры:", [2, 3]);
+const yearSemesters = [3, 4];
+
+console.log("=== Средний балл за учебный год (семестры 3 и 4) ===");
+console.log("Семестры:", yearSemesters.join(", "));
 console.log("Оценки, вошедшие в расчёт:");
-console.log(grades.filter(item => [2, 3].includes(item.semester)));
-console.log("Средний балл за год:", getAverageGradeByYear(grades, [2, 3]));
+console.log(grades.filter(item => yearSemesters.includes(item.semester)));
+console.log("Средний балл за год:", getAverageGradeByYear(grades, yearSemesters));
 
 console.log("=== Самопроверка: меняем оценку другого года ===");
 grades.push({ subject: "Физкультура", semester: 1, grade: 2 });
-console.log("Добавлена оценка 1-го семестра: Физкультура — 2");
-console.log("Средний за год (2 и 3) после изменения:", getAverageGradeByYear(grades, [2, 3]));
+console.log("Добавлена оценка 1-го семестра (другой учебный год): Физкультура — 2");
+console.log("Средний за год (3 и 4) после изменения:", getAverageGradeByYear(grades, yearSemesters));
